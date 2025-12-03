@@ -1,0 +1,6 @@
+@DemoWolverineMediator_Api_HostAddress = http://localhost:5010
+
+GET {{DemoWolverineMediator_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
